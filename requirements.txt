@@ -1,5 +1,5 @@
 beautifulsoup4==4.12.3
-Cartopy==0.22.0
+Cartopy==0.25.0
 cfunits==3.3.6
 cssselect==1.4.0
 dataframe-image==0.2.7
